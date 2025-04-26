@@ -1,70 +1,61 @@
-
-!DOCTYPE html>
+### !DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Admin Login</title>
+  <title>Device Panel</title>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
   <style>
     body {
       margin: 0;
-      padding: 0;
       font-family: 'Poppins', sans-serif;
-      background: linear-gradient(135deg, #667eea, #764ba2);
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
       height: 100vh;
       display: flex;
       align-items: center;
       justify-content: center;
     }
-    .login-box {
-      background: rgba(255, 255, 255, 0.2);
+    .device-box {
+      background: rgba(255, 255, 255, 0.25);
       border-radius: 15px;
-      backdrop-filter: blur(10px);
-      padding: 40px;
+      padding: 30px;
+      text-align: center;
+      backdrop-filter: blur(8px);
+      box-shadow: 0px 8px 32px rgba(0,0,0,0.2);
       width: 100%;
       max-width: 400px;
-      text-align: center;
-      box-shadow: 0px 8px 32px rgba(0,0,0,0.2);
     }
-    input {
+    h2 {
+      color: #333;
+      margin-bottom: 20px;
+    }
+    input, button {
       width: 90%;
-      margin: 10px 0;
+      margin: 12px 0;
       padding: 12px;
-      border: none;
       border-radius: 8px;
-      background: rgba(255,255,255,0.5);
-      outline: none;
+      border: none;
+      background: rgba(255,255,255,0.6);
       font-size: 16px;
     }
     button {
-      margin-top: 15px;
-      width: 95%;
-      padding: 12px;
-      background-color: #4f46e5;
+      background: #ff5858;
       color: white;
       font-weight: bold;
-      border: none;
-      border-radius: 8px;
       cursor: pointer;
-      transition: 0.3s;
     }
     button:hover {
-      background-color: #3b82f6;
-    }
-    h2 {
-      color: white;
-      margin-bottom: 20px;
+      background: #ff7e5f;
     }
   </style>
 </head>
 <body>
 
-<div class="login-box">
-  <h2>Admin Login</h2>
-  <form action="admin-dashboard.html">
-    <input type="text" placeholder="Username" required><br>
-    <input type="password" placeholder="Password" required><br>
-    <button type="submit">Login</button>
+<div class="device-box">
+  <h2>Device Login</h2>
+  <form>
+    <input type="text" placeholder="Device ID" required><br>
+    <input type="password" placeholder="Secret Key" required><br>
+    <button type="submit">Connect Device</button>
   </form>
 </div>
 
